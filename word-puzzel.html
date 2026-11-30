@@ -12,6 +12,18 @@
         <h1>Word Puzzle</h1>
         <p>Try and guess what the sentence below says!</p>
       </div>
+      <form>
+        <div class="form-group">
+          <textarea id="text-sentence" name="text-sentence" class="form-control"></textarea>
+          <br />
+          <button type="submit" class="btn btn-success">Submit puzzle</button>
+        </div>
+      </form>
+      <button type="button" class="hidden" id="answer">Show sentence</button>
+      
+      <p id="puzzle" class="hidden"></p>
+      <br />
+      <p id="sentence"></p>
     </div>
   </body>
 </html>
