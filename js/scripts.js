@@ -1,9 +1,12 @@
 function blankVowel(vowel) {
   let vowelArr = [a, e, i, o, u];
-  vowelArr.forEach(function(dash) {
+  vowelArr.for(function(dash) {
     const indexOfVowel = dash.indexOf(vowel);
-    if (indexOfVowel > -1) {
-      
+    if (indexOfVowel === true) {
+      p.append("-");
+    } else {
+     p.append(dash); 
     }
   });
+  return p;
 }
