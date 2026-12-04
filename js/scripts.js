@@ -1,12 +1,23 @@
-function blankVowel(vowel) {
-  let vowelArr = [a, e, i, o, u];
-  vowelArr.for(function(dash) {
-    const indexOfVowel = dash.indexOf(vowel);
-    if (indexOfVowel === true) {
-      p.append("-");
+function blankVowel(input) {
+  const p = document.querySelector("p#puzzle");
+  let vowelArr = ["a", "e", "i", "o", "u"];
+  for (let i = 0; i < input.length; i++) {
+    const c = input[i].toLowerCase();
+    const isVowel = vowelArr.includes(c);
+    if (isVowel === true) {
+     p.append("-");
     } else {
-     p.append(dash); 
-    }
-  });
+      p.append(c);
+    } 
+  };
+  // vowelArr.forEach(function(vowel) {
+  //   const indexOfVowel = input.indexOf(vowel);
+  //   console.log(indexOfVowel);
+  //   if (indexOfVowel > -1) {
+  //     p.append("-");
+  //   } else {
+  //    p.append(vowel); 
+  //   }
+  // });
   return p;
 }
