@@ -21,3 +21,8 @@ function blankVowel(input) {
   // });
   return p;
 }
+
+function handleFormSubmission(event) {
+  event.preventDefault();
+  const sentence = document.getElementById("text-sentence").value;
+}
