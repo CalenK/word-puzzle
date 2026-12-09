@@ -28,8 +28,9 @@ function handleFormSubmission(event) {
   const sentence = document.getElementById("text-sentence").value;
   document.getElementById("sentence").innerText = sentence;
   blankVowel(sentence);
+  document.querySelector("form").setAttribute("class", "hidden");
 }
 
 window.addEventListener("load", function() {
   document.querySelector("form").addEventListener("submit", handleFormSubmission);
-})
+});
