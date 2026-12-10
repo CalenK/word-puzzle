@@ -31,12 +31,12 @@ function handleFormSubmission(event) {
   document.getElementById("sentence").innerText = sentence;
   blankVowel(sentence);
   document.querySelector("form").setAttribute("class", "hidden");
-  answerBtn.removeAttribute("class");
+  answerBtn.classList.remove("hidden");
 
   answerBtn.addEventListener("click", function() {
     document.getElementById("puzzle").setAttribute("class", "hidden");
     document.getElementById("sentence").removeAttribute("class");
-    resetBtn.removeAttribute("class");
+    resetBtn.classList.remove("hidden");
     answerBtn.setAttribute("class", "hidden");
   });
 
