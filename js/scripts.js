@@ -26,6 +26,7 @@ function blankVowel(input) {
 function handleFormSubmission(event) {
   event.preventDefault();
   const answerBtn = document.querySelector("button#answer");
+  const resetBtn = document.querySelector("button#reset");
   const sentence = document.getElementById("text-sentence").value;
   document.getElementById("sentence").innerText = sentence;
   blankVowel(sentence);
@@ -35,6 +36,16 @@ function handleFormSubmission(event) {
   answerBtn.addEventListener("click", function() {
     document.getElementById("puzzle").setAttribute("class", "hidden");
     document.getElementById("sentence").removeAttribute("class");
+    resetBtn.removeAttribute("class");
+    answerBtn.setAttribute("class", "hidden");
+  });
+
+  resetBtn.addEventListener("click", function() {
+    document.querySelector("form").removeAttribute("class");
+    document.getElementById("puzzle").innerText = null;
+    document.getElementById("sentence").innerText = null;
+    document.getElementById("sentence").setAttribute("class", "hidden");
+    resetBtn.setAttribute("class", "hidden");
   });
 }
 
