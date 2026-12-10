@@ -25,10 +25,17 @@ function blankVowel(input) {
 
 function handleFormSubmission(event) {
   event.preventDefault();
+  const answerBtn = document.querySelector("button#answer");
   const sentence = document.getElementById("text-sentence").value;
   document.getElementById("sentence").innerText = sentence;
   blankVowel(sentence);
   document.querySelector("form").setAttribute("class", "hidden");
+  answerBtn.removeAttribute("class");
+
+  answerBtn.addEventListener("click", function() {
+    document.getElementById("puzzle").setAttribute("class", "hidden");
+    document.getElementById("sentence").removeAttribute("class");
+  });
 }
 
 window.addEventListener("load", function() {
