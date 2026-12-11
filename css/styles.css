@@ -5,3 +5,17 @@
 h1 {
   text-align: center;
 }
+
+.jumbotron {
+  background-color: goldenrod;
+}
+
+body {
+  background-color: purple;
+}
+
+p {
+  font-size: 23px;
+  font-family: serif;
+  color: gold;
+}
