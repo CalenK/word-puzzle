@@ -11,15 +11,6 @@ function blankVowel(input) {
       p.append(c);
     } 
   };
-  // vowelArr.forEach(function(vowel) {
-  //   const indexOfVowel = input.indexOf(vowel);
-  //   console.log(indexOfVowel);
-  //   if (indexOfVowel > -1) {
-  //     p.append("-");
-  //   } else {
-  //    p.append(vowel); 
-  //   }
-  // });
   return p;
 }
 
@@ -37,7 +28,7 @@ function handleFormSubmission(event) {
     document.getElementById("puzzle").setAttribute("class", "hidden");
     document.getElementById("sentence").removeAttribute("class");
     resetBtn.classList.remove("hidden");
-    answerBtn.setAttribute("class", "hidden");
+    answerBtn.classList.add("hidden")
   });
 
   resetBtn.addEventListener("click", function() {
@@ -45,7 +36,8 @@ function handleFormSubmission(event) {
     document.getElementById("puzzle").innerText = null;
     document.getElementById("sentence").innerText = null;
     document.getElementById("sentence").setAttribute("class", "hidden");
-    resetBtn.setAttribute("class", "hidden");
+    document.querySelector("p#puzzle").removeAttribute("class");
+    resetBtn.classList.add("hidden");
   });
 }
 
